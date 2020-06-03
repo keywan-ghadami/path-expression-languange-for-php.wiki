@@ -3,11 +3,13 @@ Here is a complete overview and a side by side comparison of the JSONPath syntax
 
 | Path Expression Languange | JMESPath| JSONPath	| Description |
 |---|---|---|---|
-| $ | $ | $	| the root object/element |
+| $ | N/A | $	| the root object/element |
 |@|@|@	|the current object/element|
 |. or []|. or [] |. or []|	child operator|
 |n/a|n/a|..|recursive descent. JSONPath borrows this syntax from E4X.|
-|*|*|*|wildcard. All objects/elements regardless their names.|
+|N/A|N/A|.*|wildcard. All objects/elements regardless their names.|
+|[*]|[*]|N/A|Projections|
+|* / : % + -|N/A|N/A|arithmetic opertors|
 |[]|[]|[]|the array operator.
 |[,]|[,]|[,]|alternate names or array indices as a set.|
 \[start\:end\:step\]|[start\:end\:step]|[start\:end\:step]	|array slice operator borrowed from ES4.|
