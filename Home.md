@@ -6,7 +6,6 @@ Here is a complete overview and a side by side comparison of the JSONPath syntax
 | $ | $ | $	| the root object/element |
 |@|@|@	|the current object/element|
 |. or []|. or [] |. or []|	child operator|
-|n/a|n/a|..|n/a|parent operator|
 |n/a|n/a|..|recursive descent. JSONPath borrows this syntax from E4X.|
 |*|*|*|wildcard. All objects/elements regardless their names.|
 |[]|[]|[]|the array operator.
