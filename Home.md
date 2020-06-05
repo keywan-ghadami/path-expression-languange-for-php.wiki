@@ -13,6 +13,7 @@ Here is a complete overview and a side by side comparison of the JSONPath syntax
      "bar":"a","foo":9,
      "bar":"b","foo":1
     }
+  ]
 }
 ```
 
