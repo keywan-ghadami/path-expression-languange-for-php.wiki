@@ -22,7 +22,7 @@ Here is a complete overview and a side by side comparison of the JSONPath syntax
 |child operator|✓|✓|✓|✓|```first.bar``` |1|
 |array access operator|✓|✓|✓|✓|```first[bar]```|1|
 |arithmetic opertors|✓|-|-|✓|```first[bar]+second[bar]*first[bar]```|3|
-filter expression|✓|✓|✓ syntax ```?()```|-|```third[?bar="a".foo]```|9|
+filter expression|✓|✓|✓ syntax ```?()```|-|```third[?bar="a"].foo```|9|
 |function expression|✓|✓|✓|✓||
 |method call|-|-|-|✓||
 |array indices as a set|✓|✓|✓|-|```[first,second].bar```|```[1,2]```|
