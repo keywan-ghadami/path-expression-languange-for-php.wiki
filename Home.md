@@ -19,6 +19,8 @@ filter expression|✓|✓|✓ different syntax ```?()```|-|-|
 |array indices as a set|✓|✓|✓|-|```[first,second].bar```|```[1,2]```|
 |array slice operator|✓|✓|✓|-	|```second.foo[2:3:1]```|```["c","d"]```|
 |projection/wildcard|✓|✓|✓|-| ```*.bar``` All objects/elements regardless their names.|```[1,2]```|
-|recursive descent|-|-|✓|-|```..```|
-|root element|✓|-|✓|-|```$```|
-|child element|✓|✓|✓|-|```@```|
+|flatten|✓|✓|-|-|||
+|pipe|✓|✓|-|-|||
+|recursive descent|-|-|✓|-|```..```||
+|root element|✓|-|✓|-|```$```||
+|child element|✓|✓|✓|-|```@```||
