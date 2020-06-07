@@ -51,7 +51,7 @@ Here is a complete overview and a side by side comparison of the syntax elements
 |recursive descent|-|-|✓|-|
 |root element|✓|-|✓|-|
 |symbolic child element|✓|✓|✓|✓|
-|numeric child element|✓|✓|-|-|
+|numeric child element|-|-|✓|-|
 
 # basic identifier
 
