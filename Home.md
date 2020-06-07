@@ -56,7 +56,7 @@ Here is a complete overview and a side by side comparison of the syntax elements
 
 Not yet supported features
 |Feature| Php Path Expression Languange | JMESPath| JSONPath| Symfony Expression | can be replaced?|
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 |[child operator with numbers](#child operator with numbers)|-|-|✓|-| array access operator|
 |recursive descent|-|-|✓|-|-|
 |direct float values|-|-|-|-|via json literal|
