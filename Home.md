@@ -38,20 +38,32 @@ Here is a complete overview and a side by side comparison of the syntax elements
 |---|---|---|---|---|
 |child operator|✓|✓|✓|✓|
 |array access operator|✓|✓|✓|✓|
-|arithmetic opertors|✓|-|-|✓|
+|array index expression|-|-|✓|✓|
+|direct numbers|✓|-|✓|✓|
+|json literals|✓|✓|-|-|
 |filter expression|✓|✓|✓|-|
 |function expression|✓|✓|✓|✓|
-|method call|-|-|-|✓|
-|array indices as a set|-|-|✓|-|
-|new array from set|✓|✓|-|-|
+|array|✓|✓|-|✓|
+|hash|✓|✓|-|✓|
 |array slice operator|✓|✓|✓|-|
 |projection/wildcard|✓|✓|✓|-|
 |flatten|✓|✓|-|-|
 |pipe|✓|✓|-|-|
-|recursive descent|-|-|✓|-|
 |root element|✓|-|✓|-|
-|symbolic child element|✓|✓|✓|✓|
-|numeric child element|-|-|✓|-|
+|arithmetic opertors|✓|-|-|✓|
+|logical operators|✓|-|-|-|✓|
+|method call|-|-|-|✓|
+
+Not yet supported features
+|Feature| Php Path Expression Languange | JMESPath| JSONPath| Symfony Expression | can be replaced?|
+|---|---|---|---|---|
+|[child operator with numbers](#child operator with numbers)|-|-|✓|-| array access operator|
+|recursive descent|-|-|✓|-|-|
+|direct float values|-|-|-|-|via json literal|
+|direct exponential numbers|-|-|-|✓|via json literal|
+|array indices as a set|-|-|✓|-|slice,array,hash|
+|Bitwise Operators|-|-|-|✓|
+
 
 # basic identifier
 
@@ -85,3 +97,12 @@ warning: With great power comes great responsibility. You should not complex exp
 |expression|result|
 |---|---|
 |```friends[count(friends)-1].name```|Joe|
+
+
+#child operator with numbers
+
+in JSONPath you can do
+```foo.1```
+in JMESPath this is not allowed but can be substituted by using the array index operator:
+```foo[1]```
+
