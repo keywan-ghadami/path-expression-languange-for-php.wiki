@@ -39,17 +39,19 @@ Here is a complete overview and a side by side comparison of the syntax elements
 |child operator|✓|✓|✓|✓|
 |array access operator|✓|✓|✓|✓|
 |arithmetic opertors|✓|-|-|✓|
-filter expression|✓|✓|✓|-|
-|function expression|✓|✓|✓|✓||
-|method call|-|-|-|✓||
-|array indices as a set|✓|✓|✓|-|
-|array slice operator|✓|✓|✓|-	|
+|filter expression|✓|✓|✓|-|
+|function expression|✓|✓|✓|✓|
+|method call|-|-|-|✓|
+|array indices as a set|-|-|✓|-|
+|new array from set|✓|✓|-|-|
+|array slice operator|✓|✓|✓|-|
 |projection/wildcard|✓|✓|✓|-|
-|flatten|✓|✓|-|-|||
-|pipe|✓|✓|-|-|||
+|flatten|✓|✓|-|-|
+|pipe|✓|✓|-|-|
 |recursive descent|-|-|✓|-|
 |root element|✓|-|✓|-|
-|child element|✓|✓|✓|-|
+|symbolic child element|✓|✓|✓|✓|
+|numeric child element|✓|✓|-|-|
 
 # basic identifier
 
