@@ -63,7 +63,7 @@ Not yet supported features
 |direct exponential numbers|-|-|-|✓|via json literal|
 |array indices as a set|-|-|✓|-|slice,array,hash|
 |Bitwise Operators|-|-|-|✓|
-
+|String contact|-|-|-|✓|
 
 # basic identifier
 
@@ -90,9 +90,7 @@ age: 20
 |```person.age + person.age```|40|
 |```person.age * person.age - person.age * (18 + 1)```|20|
 
-# over complex expressions
-
-warning: With great power comes great responsibility. You should not complex expression only because you can. Try to simplify things (see KISS) it helps to keep you application maintainable.
+# complex example expressions
 
 |expression|result|
 |---|---|
