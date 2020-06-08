@@ -23,8 +23,10 @@ friends:
     age: 19
   - name: Fred
     age: 18
-  - name: Joe
+  - name: Alice
     age: 19
+  - name: Joe
+    age: 21
 partner:
   name: Luise
   age: 20
@@ -34,29 +36,28 @@ partner:
 
 Here is a complete overview and a side by side comparison of the syntax elements with languages that influenced this language.
 
-|Feature| Php Path Expression Languange | JMESPath| JSONPath| Symfony Expression |
-|---|---|---|---|---|
-|child operator|✓|✓|✓|✓|
-|array access operator|✓|✓|✓|✓|
-|array index expression|-|-|✓|✓|
-|direct numbers|✓|-|✓|✓|
-|json literals|✓|✓|-|-|
-|filter expression|✓|✓|✓|-|
+|Feature| Php Path Expression Languange | JMESPath| JSONPath| Symfony Expression | Example | Result |
+|------|---|---|---|---|----|----|
+|child operator|✓|✓|✓|✓|```person.name```|Bob|
+|array access operator|✓|✓|✓|✓|```friends[0].name```|Anna|
 |function expression|✓|✓|✓|✓|
-|array|✓|✓|-|✓|
-|hash|✓|✓|-|✓|
+|filter expression|✓|✓|✓|-|
 |array slice operator|✓|✓|✓|-|
 |projection/wildcard|✓|✓|✓|-|
+|array|✓|✓|-|✓|
+|hash|✓|✓|-|✓|
+|json literals|✓|✓|-|-|``` `{"foo":1}`.foo```|1|
 |flatten|✓|✓|-|-|
 |pipe|✓|✓|-|-|
-|root element|✓|-|✓|-|
+|root element|✓|-|✓|-|```friends[age>=$.person.age].name```|Bob|
+|direct numbers|✓|-|✓|✓|```1```|1|
 |arithmetic opertors|✓|-|-|✓|
-|logical operators|✓|-|-|-|✓|
-|method call|-|-|-|✓|
+|logical operators|✓|-|-|✓|```friends[name="Foo"].age\|\|100```|100|
+
 
 Not yet supported features
 |Feature| Php Path Expression Languange | JMESPath| JSONPath| Symfony Expression | can be replaced?|
-|---|---|---|---|---|---|
+|--------|---|---|---|---|-----|
 |[child operator with numbers](#child operator with numbers)|-|-|✓|-| array access operator|
 |recursive descent|-|-|✓|-|-|
 |direct float values|-|-|-|-|via json literal|
@@ -64,6 +65,22 @@ Not yet supported features
 |array indices as a set|-|-|✓|-|slice,array,hash|
 |Bitwise Operators|-|-|-|✓|
 |String contact|-|-|-|✓|
+|array index expression|-|-|✓|✓|
+|method call|-|-|-|✓|
+|custom functions|-|✓*|-|✓|
+|access php constants|-|✓*|-|✓|
+|loops|(✓)|(✓)|limited|-|via 
+
+✓*=some custom implementation do not
+
+# things not supported in any of the query and expression languages 
+|Feature| Php Path Expression Languange | JMESPath| JSONPath| Symfony Expression | can be replaced?|
+|define functions|-|-|-|-|
+|define methods|-|-|-|-|
+|
+
+
+
 
 # basic identifier
 
