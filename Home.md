@@ -44,18 +44,19 @@ Here is a complete overview and a side by side comparison of the syntax elements
 |filter expression|✓|✓|✓|-|
 |array slice operator|✓|✓|✓|-|
 |projection/wildcard|✓|✓|✓|-|
-|array|✓|✓|-|✓|
+|array|✓|✓|-|✓|```[person.name,person.age]```|```[Bob,20]```|
 |hash|✓|✓|-|✓|
 |json literals|✓|✓|-|-|``` `{"foo":1}`.foo```|1|
-|flatten|✓|✓|-|-|
+|flatten|✓|✓|-|-|```friends[].age```|```[19,18,19,21]```|
 |pipe|✓|✓|-|-|
 |root element|✓|-|✓|-|```friends[age>=$.person.age].name```|Bob|
 |direct numbers|✓|-|✓|✓|```1```|1|
-|arithmetic opertors|✓|-|-|✓|
+|arithmetic opertors|✓|-|-|✓|```1+1*2```|4|
 |logical operators|✓|-|-|✓|```friends[name="Foo"].age\|\|100```|100|
 
 
-Not yet supported features
+## Not yet supported features
+
 |Feature| Php Path Expression Languange | JMESPath| JSONPath| Symfony Expression | can be replaced?|
 |--------|---|---|---|---|-----|
 | [child operator with numbers](#child-operator-with-numbers) |-|-|✓|-| array access operator|
@@ -69,16 +70,16 @@ Not yet supported features
 |method call|-|-|-|✓|
 |custom functions|-|✓*|-|✓|
 |access php constants|-|✓*|-|✓|
-|loops|(✓)|(✓)|limited|-|via 
+|loops|(✓)|(✓)|limited|-|via projections
 
-✓*=some custom implementation do not
+✓*=some implementations do not support this
 
-# things not supported in any of the query and expression languages 
+## things not supported in any of the query and expression languages 
+
 |Feature| Php Path Expression Languange | JMESPath| JSONPath| Symfony Expression | can be replaced?|
-|define functions|-|-|-|-|
-|define methods|-|-|-|-|
-|
-
+|---|---|---|---|---|---|
+|define functions|-|-|-|-|-|
+|define methods|-|-|-|-|-|
 
 
 
