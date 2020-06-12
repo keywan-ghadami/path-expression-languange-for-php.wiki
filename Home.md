@@ -58,7 +58,7 @@ Here is a complete overview and a side by side comparison of the syntax elements
 Not yet supported features
 |Feature| Php Path Expression Languange | JMESPath| JSONPath| Symfony Expression | can be replaced?|
 |--------|---|---|---|---|-----|
-|[child operator with numbers](#child operator with numbers)|-|-|✓|-| array access operator|
+| [child operator with numbers](#child-operator-with-numbers) |-|-|✓|-| array access operator|
 |recursive descent|-|-|✓|-|-|
 |direct float values|-|-|-|-|via json literal|
 |direct exponential numbers|-|-|-|✓|via json literal|
@@ -114,7 +114,7 @@ age: 20
 |```friends[count(friends)-1].name```|Joe|
 
 
-#child operator with numbers
+# child operator with numbers
 
 in JSONPath you can do
 ```foo.1```
