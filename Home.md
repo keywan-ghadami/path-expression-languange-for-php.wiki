@@ -12,7 +12,7 @@ the example data will be used as source data for all following example expressio
 
 All example can be converted to json, php format but I prefere to use yaml because it is easier to write.
 
-[convert example to json](https://lmgtfy.com/?q=yaml+to+json+online)
+[convert example to json](https://www.convertjson.com/yaml-to-json.htm)
 
 ```yaml
 person:
