@@ -67,6 +67,9 @@ Here is a complete overview and a side by side comparison of the syntax elements
 |Bitwise Operators|-|-|-|✓|
 |String contact|-|-|-|✓|
 |array index expression|-|-|✓|✓|
+|Ternary Operators|-|-|✓|
+|Range Operator|-|-|✓|
+|Array Contains Operator|(✓)|(✓)|✓|via filter
 |method call|-|-|-|✓|
 |custom functions|-|✓*|-|✓|
 |access php constants|-|✓*|-|✓|
