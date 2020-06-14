@@ -57,22 +57,26 @@ Here is a complete overview and a side by side comparison of the syntax elements
 
 ## Not yet supported features
 
+Priority from 0 to 5
+where 0 means no plan to implement
+
+
 |Feature| Php Path Expression Languange | JMESPath| JSONPath| Symfony Expression | can be replaced?|
 |--------|---|---|---|---|-----|
-| [child operator with numbers](#child-operator-with-numbers) |-|-|✓|-| array access operator|
-|recursive descent|-|-|✓|-|-|
-|direct float values|-|-|-|-|via json literal|
-|direct exponential numbers|-|-|-|✓|via json literal|
-|array indices as a set|-|-|✓|-|slice,array,hash|
+| [child operator with numbers](#child-operator-with-numbers) |3|-|✓|-| array access operator|
+|recursive descent|2|-|✓|-|-|
+|direct float values|0|-|-|-|via json literal|
+|direct exponential numbers|0|-|-|✓|via json literal|
+|array indices as a set|2|-|✓|-|slice,array,hash|
 |Bitwise Operators|-|-|-|✓|
-|String contact|-|-|-|✓|
-|array index expression|-|-|✓|✓|
-|Ternary Operators|-|-|✓|
-|Range Operator|-|-|✓|
+|String contact|4|-|-|✓|
+|array index expression|3|-|✓|✓|
+|Ternary Operators|3|-|✓|
+|Range Operator|2|-|✓|
 |Array Contains Operator|(✓)|(✓)|✓|via filter
-|method call|-|-|-|✓|
-|custom functions|-|✓*|-|✓|
-|access php constants|-|✓*|-|✓|
+|method call|1|-|-|✓|
+|custom functions|3|✓*|-|✓|
+|access php constants|0|✓*|-|✓|
 |loops|(✓)|(✓)|limited|-|via projections
 
 ✓*=some implementations do not support this
@@ -110,13 +114,6 @@ age: 20
 |---|---|
 |```person.age + person.age```|40|
 |```person.age * person.age - person.age * (18 + 1)```|20|
-
-# complex example expressions
-
-|expression|result|
-|---|---|
-|```friends[count(friends)-1].name```|Joe|
-
 
 # child operator with numbers
 
