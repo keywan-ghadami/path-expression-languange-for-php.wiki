@@ -70,10 +70,10 @@ where 0 means no plan to implement
 |array indices as a set|2|-|✓|-|slice,array,hash|
 |Bitwise Operators|-|-|-|✓|
 |String contact|4|-|-|✓|
-|array index expression|3|-|✓|✓|
-|Ternary Operators|3|-|✓|
-|Range Operator|2|-|✓|
-|Array Contains Operator|(✓)|(✓)|✓|via filter
+|array index expression|3|-|-|✓|
+|Ternary Operators|3|-|-|✓|
+|Range Operator|2|-|-|✓|
+|Array Contains Operator|(✓)|(✓)|(✓)|✓|via filter
 |method call|1|-|-|✓|
 |custom functions|3|✓*|-|✓|
 |access php constants|0|✓*|-|✓|
