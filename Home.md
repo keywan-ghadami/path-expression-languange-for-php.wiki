@@ -49,10 +49,10 @@ Here is a complete overview and a side by side comparison of the syntax elements
 |json literals|✓|✓|-|-|``` `{"foo":1}`.foo```|1|
 |flatten|✓|✓|-|-|```friends[].age```|```[19,18,19,21]```|
 |pipe|✓|✓|-|-|
-|root element|✓|-|✓|-|```friends[age>=$.person.age].name```|Bob|
+|root element|✓|-|✓|-|```friends[?@.age>=$.person.age].name```|Bob|
 |direct numbers|✓|-|✓|✓|```1```|1|
 |arithmetic opertors|✓|-|-|✓|```1+1*2```|4|
-|logical operators|✓|-|-|✓|```friends[name="Foo"].age\|\|100```|100|
+|logical operators|✓|-|-|✓|```friends[?@.name="Foo"].age\|\|100```|100|
 
 
 ## Not yet supported features
